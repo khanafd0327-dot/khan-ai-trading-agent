@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.khanai.trading'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.khanai.trading'
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName '0.3.0'
+    }
+}
